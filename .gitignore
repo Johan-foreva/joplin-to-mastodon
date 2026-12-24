@@ -1,0 +1,10 @@
+dist/
+node_modules/
+publish/
+
+.env
+.env.*
+!.env.example
+
+.vscode/
+.idea/

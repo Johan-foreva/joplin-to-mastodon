@@ -1,0 +1,11 @@
+{
+  "manifest_version": 1,
+  "id": "com.johanforeva.JoplinToMastodon",
+  "name": "Joplin to Mastodon",
+  "version": "0.1.0",
+  "description": "Publish the current Joplin note to a Mastodon or Glitch-Soc server.",
+  "author": "Local",
+  "app_min_version": "3.0.0",
+  "platforms": ["desktop"],
+  "categories": ["integrations"]
+}
