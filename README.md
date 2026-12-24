@@ -2,6 +2,8 @@
 
 A Joplin desktop plugin for publishing notes to Mastodon-compatible servers, including Glitch-Soc.
 
+# [Инструкция по установке и настройке на русском](https://github.com/Johan-foreva/joplin-to-mastodon/blob/main/INSTALL_RU.md)
+
 ## Features
 
 - Publish the currently selected note from the Joplin note toolbar.
